@@ -14,7 +14,7 @@ A VR mod for **Vampire Survivors** on Steam, with a test version for the [Pico 4
 - Optional: bHaptics gear, with the bHaptics Player running
 
 ## Install (PC)
-1. Download `VampireSurvivorsVR-0.9.2.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
+1. Download `VampireSurvivorsVR-0.9.3.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **VampireSurvivorsVR.exe** and press **INSTALL**.
 3. Start SteamVR, put the headset on and press **START**. You can also start the game normally from Steam.
 
@@ -34,10 +34,10 @@ You need a Pico 4, an Android phone with Vampire Survivors from Google Play, a W
 3. Connect the headset and press **INSTALL**. After that the game starts on the headset, without the PC or the phone.
 
 Good to know:
-- Updating the game with this installer has been tested on a real Pico 4. Copying the game from a phone and a first install on a headset without the game have only been tested with simulated devices so far.
+- Test 17 has been played on a real Pico 4, and its installer was tested there. The newest test version has not been played on a headset yet; if it gives you trouble, use test 17. Copying the game from a phone and a first install on a headset without the game have only been tested with simulated devices so far.
 - DLC does not come along, neither from Steam nor from Google Play. The headset has its own save.
 - No bHaptics on the headset yet.
-- Quest is not supported yet, it has never been tried.
+- **Quest 2, Pro, 3 and 3S:** the installer puts the mod there too, but nobody has tried it yet. It may not start. If you try, please report how it went, with the zip from **SAVE LOGS**.
 
 ## In the game
 | | |
