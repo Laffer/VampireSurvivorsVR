@@ -2,7 +2,7 @@
 
 ![Vampire Survivors VR](promo.png)
 
-A VR mod for **Vampire Survivors** (Steam). The battlefield becomes a table in front of you: the ground lies down, and every character, monster and pickup stands up on it in real 3D. Or step inside in first person. Made by Laffer.
+A VR mod for **Vampire Survivors** on Steam, with a test version for the [Pico 4](#on-a-pico-4-without-a-pc-test-version). The battlefield becomes a table in front of you: the ground lies down, and every character, monster and pickup stands up on it in real 3D. Or step inside in first person. Made by Laffer.
 
 *The picture above is promo art, not a screenshot.*
 
@@ -13,8 +13,8 @@ A VR mod for **Vampire Survivors** (Steam). The battlefield becomes a table in f
 - [Microsoft Visual C++ runtime (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe). Most PCs have it, and the launcher tells you if it is missing
 - Optional: bHaptics gear, with the bHaptics Player running
 
-## Install
-1. Download `VampireSurvivorsVR-0.9.1.zip` from [Releases](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
+## Install (PC)
+1. Download `VampireSurvivorsVR-0.9.2.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **VampireSurvivorsVR.exe** and press **INSTALL**.
 3. Start SteamVR, put the headset on and press **START**. You can also start the game normally from Steam.
 
@@ -22,6 +22,22 @@ The exe is not signed, so Windows may show "Windows protected your PC". Choose *
 
 **Update:** run the new version's exe and press **UPDATE**. Your settings are kept.
 **Remove:** press **UNINSTALL** in the same exe. The game's own files are not changed.
+
+## On a Pico 4, without a PC (test version)
+There is a first test version that runs on the headset itself: **Vampire Survivors VR Mod for Pico 4**, on the [Releases](https://github.com/Laffer/VampireSurvivorsVR/releases) page, marked *Pre-release*.
+
+It is based on the **Android** game, not the Steam one. The download contains no game files: the installer copies the game from your own Android phone, adds VR to the copy, and puts it on the headset. Nothing on the phone is changed.
+
+You need a Pico 4, an Android phone with Vampire Survivors from Google Play, a Windows PC and a USB cable.
+1. Download the `Pico4` zip, unzip it and run **VampireSurvivorsVRMod-Setup.exe**. **HOW TO** in it shows how to switch on USB debugging on the phone and the headset.
+2. Connect the phone and press **COPY THE GAME**.
+3. Connect the headset and press **INSTALL**. After that the game starts on the headset, without the PC or the phone.
+
+Good to know:
+- The installer has only been tested with a simulated phone and headset so far. The game it builds has the same contents as the version tested on a Pico 4.
+- DLC does not come along, neither from Steam nor from Google Play. The headset has its own save.
+- No bHaptics on the headset yet.
+- Quest is not supported yet, it has never been tried.
 
 ## In the game
 | | |
