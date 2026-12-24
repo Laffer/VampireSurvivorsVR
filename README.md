@@ -34,7 +34,7 @@ You need a Pico 4, an Android phone with Vampire Survivors from Google Play, a W
 3. Connect the headset and press **INSTALL**. After that the game starts on the headset, without the PC or the phone.
 
 Good to know:
-- The installer has only been tested with a simulated phone and headset so far. The game it builds has the same contents as the version tested on a Pico 4.
+- Updating the game with this installer has been tested on a real Pico 4. Copying the game from a phone and a first install on a headset without the game have only been tested with simulated devices so far.
 - DLC does not come along, neither from Steam nor from Google Play. The headset has its own save.
 - No bHaptics on the headset yet.
 - Quest is not supported yet, it has never been tried.
