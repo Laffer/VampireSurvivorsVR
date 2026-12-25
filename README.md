@@ -2,7 +2,7 @@
 
 ![Vampire Survivors VR](promo.png)
 
-A VR mod for **Vampire Survivors** on Steam, with a test version for [Pico 4 and Quest](#on-a-pico-4-or-quest-without-a-pc-test-version). The battlefield becomes a table in front of you: the ground lies down, and every character, monster and pickup stands up on it in real 3D. Or step inside in first person. Made by Laffer.
+A VR mod for **Vampire Survivors** on Steam, with a test version for [Pico 4 and Quest](#on-a-pico-4-or-quest-without-a-pc-test-version). The battlefield becomes a table in front of you: the ground lies down, and every character, monster and pickup stands up on it in real 3D. Or step inside in first person, or follow your character in third person. Made by Laffer.
 
 *The picture above is promo art, not a screenshot.*
 
@@ -14,7 +14,7 @@ A VR mod for **Vampire Survivors** on Steam, with a test version for [Pico 4 and
 - Optional: bHaptics gear, with the bHaptics Player running
 
 ## Install (PC)
-1. Download `VampireSurvivorsVR-0.9.3.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
+1. Download `VampireSurvivorsVR-0.9.8.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **VampireSurvivorsVR.exe** and press **INSTALL**.
 3. Start SteamVR, put the headset on and press **START**. You can also start the game normally from Steam.
 
@@ -43,9 +43,9 @@ Good to know:
 |---|---|
 | **Key left of 1**, gamepad **Select**, or VR **Y** / left stick click | VR settings |
 | Left stick | move |
-| Right stick, or **Q** / **E** | turn in first person |
-| **F8** | first person on / off |
-| **F9**, or right stick click | recentre |
+| Right stick, or **Q** / **E** | turn in 1st and 3rd person |
+| **Right stick click**, or **F8** | change the view: table, 1st person, 3rd person |
+| **F9**, or hold the right stick down | recentre |
 | **F10** | next table preset |
 
 All keys can be changed, in the VR settings or in the launcher. The other controls are under **CONTROLS** in the launcher.
@@ -53,7 +53,7 @@ All keys can be changed, in the VR settings or in the launcher. The other contro
 ## Problems
 Press **SAVE LOGS** in the launcher and describe the problem under [Issues](https://github.com/Laffer/VampireSurvivorsVR/issues). The logs can contain folder names from your PC, so look through the zip before you share it.
 
-Known limits: damage numbers lie flat on the ground, and the solid scenery is worked out from the game's pictures, so now and then a wall is too low or a roof stands up.
+Known limits: the solid scenery is worked out from the game's pictures, so now and then a wall is too low or a roof stands up.
 
 ## Support
 The mod is free. If you enjoy it and feel like it, you can buy me a coffee on **[Ko-fi](https://ko-fi.com/laffer84178)**. No pressure.
