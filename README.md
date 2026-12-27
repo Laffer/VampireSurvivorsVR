@@ -14,7 +14,7 @@ A VR mod for **Vampire Survivors** on Steam, with a test version for [Pico 4 and
 - Optional: bHaptics gear, with the bHaptics Player running
 
 ## Install (PC)
-1. Download `VampireSurvivorsVR-0.9.8.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
+1. Download `VampireSurvivorsVR-1.0.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **VampireSurvivorsVR.exe** and press **INSTALL**.
 3. Start SteamVR, put the headset on and press **START**. You can also start the game normally from Steam.
 
@@ -44,6 +44,8 @@ Good to know:
 | **Key left of 1**, gamepad **Select**, or VR **Y** / left stick click | VR settings |
 | Left stick | move |
 | Right stick, or **Q** / **E** | turn in 1st and 3rd person |
+| Right stick | aim on the table |
+| VR controllers | aim in 1st and 3rd person |
 | **Right stick click**, or **F8** | change the view: table, 1st person, 3rd person |
 | **F9**, or hold the right stick down | recentre |
 | **F10** | next table preset |
