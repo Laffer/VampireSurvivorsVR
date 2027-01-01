@@ -14,13 +14,13 @@ A VR mod for **Vampire Survivors** on Steam, with a test version for [Pico 4 and
 - Optional: bHaptics gear, with the bHaptics Player running
 
 ## Install (PC)
-1. Download `VampireSurvivorsVR-1.0.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
+1. Download `VampireSurvivorsVR-1.0.3.zip` from the [latest release](https://github.com/Laffer/VampireSurvivorsVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **VampireSurvivorsVR.exe** and press **INSTALL**.
 3. Start SteamVR, put the headset on and press **START**. You can also start the game normally from Steam.
 
 The exe is not signed, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**, if you downloaded it from this page.
 
-**Update:** run the new version's exe and press **UPDATE**. Your settings are kept.
+**Update:** run the new version's exe and press **UPDATE**. Your settings are kept. From v1.0.3 on the launcher finds new versions by itself: press **UPDATE TO ...** and it does the rest. To look, it asks GitHub at each start; you can switch that off.
 **Remove:** press **UNINSTALL** in the same exe. The game's own files are not changed.
 
 ## On a Pico 4 or Quest, without a PC (test version)
